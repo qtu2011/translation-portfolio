@@ -88,9 +88,9 @@
     return li;
   }
 
-  // 最新譯作：自動取出版日期最新的 6 本
+  // 最新譯作：自動取出版日期最新的 3 本
   var latest = document.getElementById('latest');
-  books.slice(0, 6).forEach(function (b) { latest.appendChild(makeBook(b, true)); });
+  books.slice(0, 3).forEach(function (b) { latest.appendChild(makeBook(b, true)); });
   document.getElementById('latest-note').textContent = L.latestNote.apply(null, ym(books[0].date));
 
   var shelf = document.getElementById('shelf');
